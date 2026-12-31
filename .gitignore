@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# Local scratch workspace
+_scratch/
+
 # Wrangler
 .wrangler/
 .dev.vars
